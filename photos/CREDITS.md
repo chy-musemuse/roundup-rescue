@@ -1,0 +1,36 @@
+# Photo credits — RoundUp Rescue demo pet photos
+
+All 24 photos were retrieved from Wikimedia Commons on 2026-12-30 and are used under the free licenses listed below (CC0, Public domain, or CC BY — all permit commercial use; CC BY requires attribution, provided here). Each image was cropped to 4:3 and resized to 400×300 px JPEG for the demo site; no other edits were made.
+
+These are illustrative stock photos for synthetic demo profiles only. They are not photos of actual PetFinder.my listings or of the fictional pets named on the site.
+
+| File | Subject | Author (as credited on Commons) | License | Source (Wikimedia Commons file page) |
+|---|---|---|---|---|
+| pet01.jpg | Adult brown dog portrait (dog) | Gkm563 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Alert brown Indian pariah dog close portrait in park 02.jpg](<https://commons.wikimedia.org/wiki/File:Alert_brown_Indian_pariah_dog_close_portrait_in_park_02.jpg>) |
+| pet02.jpg | Foster kittens group (cat) | Jennifer C. | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Foster Kittens (26531085772).jpg](<https://commons.wikimedia.org/wiki/File:Foster_Kittens_(26531085772).jpg>) |
+| pet03.jpg | Senior Labrador resting (dog) | Marek Ślusarczyk ( Tupungato ) Photo portfolio | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [43 Old dog - senior labrador dog with collar resting on sidewalk.jpg](<https://commons.wikimedia.org/wiki/File:43_Old_dog_-_senior_labrador_dog_with_collar_resting_on_sidewalk.jpg>) |
+| pet04.jpg | Tabby-and-white cat, blue eyes (cat) | AdinaVoicu | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Tabby cat with blue eyes-3336579.jpg](<https://commons.wikimedia.org/wiki/File:Tabby_cat_with_blue_eyes-3336579.jpg>) |
+| pet05.jpg | Dog using a wheelchair (dog) | Compassion Over Killing | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Dog wheelchair2.jpg](<https://commons.wikimedia.org/wiki/File:Dog_wheelchair2.jpg>) |
+| pet06.jpg | Golden tabby kitten (cat) | Marie-Lan Nguyen | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | [Golden tabby and white kitten n01.jpg](<https://commons.wikimedia.org/wiki/File:Golden_tabby_and_white_kitten_n01.jpg>) |
+| pet07.jpg | Japanese spitz puppy (dog) | Yuliya Strizhkina | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Small (puppy of) Japanese spitz (Nihon Supittsu) Simba Tsar Zverei, Kiev Ukraine.JPG](<https://commons.wikimedia.org/wiki/File:Small_(puppy_of)_Japanese_spitz_(Nihon_Supittsu)_Simba_Tsar_Zverei,_Kiev_Ukraine.JPG>) |
+| pet08.jpg | Black cat on a quilt (cat) | Candeadly | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Black cat lying on a blue bed quilt.jpg](<https://commons.wikimedia.org/wiki/File:Black_cat_lying_on_a_blue_bed_quilt.jpg>) |
+| pet09.jpg | German Shepherd puppy, 8 weeks (dog) | Marilyn Peddle | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [01 puppy portrait Kim 8 weeks.jpg](<https://commons.wikimedia.org/wiki/File:01_puppy_portrait_Kim_8_weeks.jpg>) |
+| pet10.jpg | Tiny calico kitten in a hand (cat) | Leo Rodman | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [A kitten in the hand (Flickr).jpg](<https://commons.wikimedia.org/wiki/File:A_kitten_in_the_hand_(Flickr).jpg>) |
+| pet11.jpg | Bullmastiff puppy (dog) | Joshin Yamada | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Bullmastiff puppy fawn portrait.jpg](<https://commons.wikimedia.org/wiki/File:Bullmastiff_puppy_fawn_portrait.jpg>) |
+| pet12.jpg | Foster cats and kittens resting together (cat) | Jennifer C. | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Foster Kittens (27443875802).jpg](<https://commons.wikimedia.org/wiki/File:Foster_Kittens_(27443875802).jpg>) |
+| pet13.jpg | Black Labrador (rescue dog) (dog) | Aciarium | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [DSC09611a Search and Rescue Dog, Austrian Red Cross Perchtoldsdorf, 2024-10.jpg](<https://commons.wikimedia.org/wiki/File:DSC09611a_Search_and_Rescue_Dog,_Austrian_Red_Cross_Perchtoldsdorf,_2024-10.jpg>) |
+| pet14.jpg | Ginger cat outdoors (cat) | GPS 56 from New Zealand | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Ginger Cat (15421086046).jpg](<https://commons.wikimedia.org/wiki/File:Ginger_Cat_(15421086046).jpg>) |
+| pet15.jpg | Spotted white-and-black dog (dog) | Gkm563 | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Spotted white and black Indian pariah dog seated portrait at night, Lucknow 01.jpg](<https://commons.wikimedia.org/wiki/File:Spotted_white_and_black_Indian_pariah_dog_seated_portrait_at_night,_Lucknow_01.jpg>) |
+| pet16.jpg | Calico cat on a cat house (cat) | Kafun | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Calico Cat On A Cat House.jpg](<https://commons.wikimedia.org/wiki/File:Calico_Cat_On_A_Cat_House.jpg>) |
+| pet17.jpg | American Staffordshire terrier (dog) | Joselodos | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [American Staffordshire terrier portrait.jpg](<https://commons.wikimedia.org/wiki/File:American_Staffordshire_terrier_portrait.jpg>) |
+| pet18.jpg | Grey cat (cat) | Erich Ferdinand from germany | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Gray cat moan (15524933361).jpg](<https://commons.wikimedia.org/wiki/File:Gray_cat_moan_(15524933361).jpg>) |
+| pet19.jpg | White dog lying outdoors (dog) | Jennifer C. | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [White Dog (21254001075).jpg](<https://commons.wikimedia.org/wiki/File:White_Dog_(21254001075).jpg>) |
+| pet20.jpg | Senior Persian cat, 18 years old (cat) | Don Ramey Logan | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Purr Lexus persian Purebred @ 18 years of age.jpg](<https://commons.wikimedia.org/wiki/File:Purr_Lexus_persian_Purebred_@_18_years_of_age.jpg>) |
+| pet21.jpg | Senior dog with a greying muzzle (dog) | Trevor Hurlbut | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [Old dog noah (1 of 1).jpg](<https://commons.wikimedia.org/wiki/File:Old_dog_noah_(1_of_1).jpg>) |
+| pet22.jpg | Grey cat wearing a recovery cone (cat) | W.carter | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [Gray cat wearing a pet cone and watching the doings of a photograper 2.jpg](<https://commons.wikimedia.org/wiki/File:Gray_cat_wearing_a_pet_cone_and_watching_the_doings_of_a_photograper_2.jpg>) |
+| pet23.jpg | Dog wearing an Elizabethan collar (dog) | Renibeni at English Wikipedia | Public domain (as stated on the file page) | [Cone-head Reni - dog in Elizabethan collar.jpg](<https://commons.wikimedia.org/wiki/File:Cone-head_Reni_-_dog_in_Elizabethan_collar.jpg>) |
+| pet24.jpg | Blind calico cat (cat) | Calipoi | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | [Female blind calico cat.jpg](<https://commons.wikimedia.org/wiki/File:Female_blind_calico_cat.jpg>) |
+
+License summary: CC BY 2.0 × 9, CC BY 2.5 × 1, CC BY 3.0 × 1, CC BY 4.0 × 4, CC0 × 8, Public domain × 1.
+
+Suggested site footer attribution: “Pet photos: Wikimedia Commons contributors, CC0 / Public domain / CC BY — full credits in photos/CREDITS.md.” Keep this file (or an equivalent credits page) with any deployment that uses the CC BY images.
