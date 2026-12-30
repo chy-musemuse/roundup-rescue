@@ -52,17 +52,18 @@ to the animals least likely to be adopted in 100 days, with a public audit trail
 <div class="step"><b>3 · Model routes it</b><br><span class="small">Risk × funding gap, fairness caps per pet &amp; shelter. Reason shown for every allocation.</span></div>
 </div>
 <p class="small"><b>Meet Luna</b> (synthetic demo profile): a cat waiting 96 days, 69% long-stay risk, RM348 short of her care goal. Every round-up below is routed to pets like her first — not to the cutest photo. <b>Judges, 30-second path:</b> change the bill → Pay → see who got what and why → try an attack in Anti-abuse → change a pet in the Risk calculator.</p>
+<div class="card" style="display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;margin:14px 0"><img src="photos/pet04.jpg" alt="Luna, illustrative photo for a synthetic demo cat" style="width:150px;height:120px;object-fit:cover;border-radius:12px"><div><b>Luna · waiting 96 days</b><br><span class="badge hi">HIGH long-stay risk</span> <b>69%</b><div class="bar" style="margin:8px 0"><i style="width:13%"></i></div><span class="small">RM52 of RM400 · <b>RM348 still needed</b> · StrayAid Ipoh (fictional)<br>Your round-up is routed to pets like Luna first.</span></div></div>
 <p class="small">Why B2B? “Donate Now” buttons get ignored; checkout is a daily habit merchants already own.
 Merchants get CSR reporting, sponsors get an auditable ledger, rescuers get steady micro-funding —
 no app download, no new donor account. Try it →</p>
 </div>
 <div class="card">
 <h3>☕ KopiKita Café — checkout <span class="badge md">fictional merchant</span></h3>
-<label>Your bill (RM) — judges: type any amount</label>
+<label for="bill">Your bill (RM) — judges: type any amount</label>
 <input id="bill" type="number" step="0.10" min="0.10" value="18.40">
-<label>Round up to nearest</label>
+<label for="roundTo">Round up to nearest</label>
 <select id="roundTo"><option value="1">RM1</option><option value="5">RM5</option><option value="10">RM10</option></select>
-<label for="optin"><input id="optin" type="checkbox" checked style="width:auto"> Yes, round up for shelter pets (opt-in; untick = no donation)</label>
+<label for="optin"><input id="optin" type="checkbox" checked style="width:auto"> Yes, round up for shelter pets (opt-in; untick = no donation · demo is pre-ticked for judges, production starts unticked)</label>
 <div class="row"><span>Round-up donation</span><b id="don">RM0.60</b></div>
 <div class="row"><span>Sponsor match 1:1</span><b id="match">RM0.60</b></div>
 <div class="row"><span>Total to pets</span><b id="tot" class="big" style="font-size:22px">RM1.20</b></div>
@@ -74,8 +75,8 @@ no app download, no new donor account. Try it →</p>
 </section>
 
 <h2 id="pets">Waiting longest — where the money goes</h2>
-<p class="small">Synthetic demo profiles scored live in your browser by the distilled model (CV AUC 0.716; full LightGBM 0.780 in the notebook).
-Allocation weight = risk<sup>1.5</sup> × remaining gap, capped per pet (max RM300 or 50% of goal in this demo session) and per shelter (RM500/day), water-filled until placed or caps bind. Compare: an equal split would send the same to a 9%-risk kitten as to Luna at 69%; risk-weighting concentrates on long-stay pets while caps stop any one pet or shelter absorbing everything.</p>
+<p class="small">Synthetic demo profiles scored live in your browser by the distilled model (CV AUC 0.717; full LightGBM 0.780 in the notebook).
+Allocation weight = risk<sup>1.5</sup> × remaining gap, capped per pet (max RM300 or 50% of goal in this demo session) and per shelter (RM500/day), water-filled in nightly batches (minimum RM0.05 per pet per batch, so sen-level round-ups are pooled rather than paid out one by one) until placed or caps bind. Compare: an equal split would send the same to a 9%-risk kitten as to Luna at 69%; risk-weighting concentrates on long-stay pets while caps stop any one pet or shelter absorbing everything.</p>
 <div class="grid" id="petGrid"></div>
 
 <h2 id="audit">Sponsor audit dashboard</h2>
@@ -128,7 +129,7 @@ Score = P(still unadopted after 100 days). Correlation, not destiny: the score o
 <div class="big" id="rScore">–</div><div id="rBadge"></div>
 <p class="small" id="rGoal"></p>
 <h3 style="margin-top:14px">Top drivers</h3><div id="rDrivers"></div>
-<p class="small">Validation: 5-fold CV on 14,993 profiles — age-only AUC 0.642 · browser model 0.716 · LightGBM 0.780.
+<p class="small">Validation: 5-fold CV on 14,993 profiles — age-only AUC 0.642 · browser model 0.717 · LightGBM 0.780.
 Top-decile pets actually long-stay 69.8% of the time vs 28.0% base rate (LightGBM).
 Weakest subgroup: seriously injured pets (AUC 0.686) — disclosed, and fairness caps stop the model starving any group.</p>
 </div></div>
@@ -207,7 +208,7 @@ function allocate(amount){ // water-filling with fairness caps; exact to the sen
   let placed=0;
   elig.forEach((p,i)=>{let give=Math.min(left*w[i]/W,p.gap,Math.min(300,p.goal*0.5)-p.matched,500-(shelterDay[p.shelter]??0));
    give=Math.floor(give*100)/100;
-   if(give>=0.01){p.raised+=give;p.gap=Math.round((p.gap-give)*100)/100;p.matched+=give;
+   if(give>=0.05){p.raised+=give;p.gap=Math.round((p.gap-give)*100)/100;p.matched+=give;
     shelterDay[p.shelter]=(shelterDay[p.shelter]??0)+give;placed+=give;
     const e=out.find(o=>o.p===p);e?e.amt=Math.round((e.amt+give)*100)/100:out.push({p,amt:give})}});
   left=Math.round((left-placed)*100)/100;
@@ -271,6 +272,7 @@ function costCalc(){const u=Math.max(0,+$('cUsers').value||0),tx=Math.max(0,+$('
  <div class="row"><span>Sponsor match pool needed / month</span><b>${rm(u*tx*avg*m)}</b></div><div class="row"><span>Hosting + inference</span><b>RM0.00</b></div>
  <div class="row"><span>Cost per 1,000 active users</span><b>RM0.00 (≈ $0)</b></div>
  <div class="row"><span>Net margin to shelters</span><b class="ok">100% of gross</b></div>
+ <div class="row"><span>Stress test: if platform ops/support cost RM10 per 1,000 users</span><b>${gross? ((u/1000*10)/gross*100).toFixed(2):'0.00'}% of gross at this scale</b></div>
  <p class="small">Even at 1/10th this adoption (${Math.round(u/10).toLocaleString()} shoppers), shelters net ${rm(gross/10)}/month at zero running cost — the Budget Deployment argument.</p>`}
 ['cUsers','cTx','cAvg','cMatch'].forEach(id=>$(id).addEventListener('input',costCalc));
 renderPets();renderLedger();checkoutCalc();riskCalc();costCalc();
