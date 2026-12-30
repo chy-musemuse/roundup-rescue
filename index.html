@@ -150,7 +150,7 @@ round-up + match reaches shelters. If fees were deducted instead, net = gross ×
 <footer>
 RoundUp Rescue — Kaggle PetFinder.my “AI Fur Good” entry (Budget Deployment + Main Track).
 All payments simulated; merchants, sponsor, shelters and pets on this page are fictional/synthetic.
-Model trained on the official Adoption Prediction starter data (14,993 profiles); no PetFinder.my live site was scraped.
+Pet photos are illustrative stock images under free licences (full credits in photos/CREDITS.md); profiles themselves are synthetic. Model trained on the official Adoption Prediction starter data (14,993 profiles); no PetFinder.my live site was scraped.
 Real deployment: PetFinder.my verifies shelters, existing payment rails settle round-ups, receipts gate release of held funds.
 </footer>
 <script>
@@ -161,19 +161,35 @@ function score(p){const f=featVec(p);let z=MODEL.intercept;const contrib=[];
  MODEL.features.forEach((n,i)=>{const c=MODEL.coef[i]*(f[n]-MODEL.mean[i])/MODEL.sd[i];z+=c;contrib.push([n,c])});
  return{p:1/(1+Math.exp(-z)),contrib:contrib.sort((a,b)=>Math.abs(b[1])-Math.abs(a[1]))}}
 const PETS=[
-{name:"Milo",type:1,age:18,gender:1,health:2,vacc:2,dew:2,ster:2,photos:1,qty:1,descWords:9,fee:0,shelter:"PawHope KL",wait:142,goal:600,raised:118,emoji:"🐕"},
-{name:"Siti & 4 kittens",type:2,age:14,gender:3,health:1,vacc:3,dew:3,ster:2,photos:2,qty:5,descWords:15,fee:0,shelter:"MeowCare PJ",wait:121,goal:900,raised:203,emoji:"🐈"},
-{name:"Bruno",type:1,age:72,gender:1,health:2,vacc:1,dew:1,ster:1,photos:3,qty:1,descWords:60,fee:50,shelter:"PawHope KL",wait:208,goal:750,raised:341,emoji:"🦮"},
-{name:"Luna",type:2,age:8,gender:2,health:1,vacc:2,dew:2,ster:2,photos:0,qty:1,descWords:6,fee:0,shelter:"StrayAid Ipoh",wait:96,goal:400,raised:52,emoji:"🐱"},
-{name:"Rocky",type:1,age:30,gender:1,health:3,vacc:1,dew:1,ster:1,photos:4,qty:1,descWords:80,fee:100,shelter:"StrayAid Ipoh",wait:167,goal:1200,raised:690,emoji:"🐶"},
-{name:"Mochi",type:2,age:3,gender:2,health:1,vacc:1,dew:1,ster:2,photos:9,qty:1,descWords:120,fee:80,shelter:"MeowCare PJ",wait:12,goal:300,raised:244,emoji:"😺"},
-{name:"Coco",type:1,age:2,gender:2,health:1,vacc:2,dew:2,ster:2,photos:8,qty:1,descWords:90,fee:150,shelter:"PawHope KL",wait:5,goal:300,raised:271,emoji:"🐩"},
-{name:"Ah Boy",type:2,age:48,gender:1,health:2,vacc:3,dew:3,ster:2,photos:1,qty:1,descWords:20,fee:0,shelter:"StrayAid Ipoh",wait:189,goal:500,raised:97,emoji:"🐈‍⬛"}];
+{name:"Milo",type:1,age:18,gender:1,health:2,vacc:2,dew:2,ster:2,photos:1,qty:1,descWords:9,fee:0,shelter:"PawHope KL",wait:142,goal:600,raised:118,emoji:"🐕",img:"photos/pet01.jpg"},
+{name:"Siti & 4 kittens",type:2,age:14,gender:3,health:1,vacc:3,dew:3,ster:2,photos:2,qty:5,descWords:15,fee:0,shelter:"MeowCare PJ",wait:121,goal:900,raised:203,emoji:"🐈",img:"photos/pet02.jpg"},
+{name:"Bruno",type:1,age:72,gender:1,health:2,vacc:1,dew:1,ster:1,photos:3,qty:1,descWords:60,fee:50,shelter:"PawHope KL",wait:208,goal:750,raised:341,emoji:"🦮",img:"photos/pet03.jpg"},
+{name:"Luna",type:2,age:8,gender:2,health:1,vacc:2,dew:2,ster:2,photos:0,qty:1,descWords:6,fee:0,shelter:"StrayAid Ipoh",wait:96,goal:400,raised:52,emoji:"🐱",img:"photos/pet04.jpg"},
+{name:"Rocky",type:1,age:30,gender:1,health:3,vacc:1,dew:1,ster:1,photos:4,qty:1,descWords:80,fee:100,shelter:"StrayAid Ipoh",wait:167,goal:1200,raised:690,emoji:"🐶",img:"photos/pet05.jpg"},
+{name:"Mochi",type:2,age:3,gender:2,health:1,vacc:1,dew:1,ster:2,photos:9,qty:1,descWords:120,fee:80,shelter:"MeowCare PJ",wait:12,goal:300,raised:244,emoji:"😺",img:"photos/pet06.jpg"},
+{name:"Coco",type:1,age:2,gender:2,health:1,vacc:2,dew:2,ster:2,photos:8,qty:1,descWords:90,fee:150,shelter:"PawHope KL",wait:5,goal:300,raised:271,emoji:"🐩",img:"photos/pet07.jpg"},
+{name:"Ah Boy",type:2,age:48,gender:1,health:2,vacc:3,dew:3,ster:2,photos:1,qty:1,descWords:20,fee:0,shelter:"StrayAid Ipoh",wait:189,goal:500,raised:97,emoji:"🐈‍⬛",img:"photos/pet12.jpg"},
+{name:"Kopi",type:1,age:9,gender:1,health:1,vacc:2,dew:2,ster:2,photos:2,qty:1,descWords:14,fee:0,shelter:"SecondChance Penang",wait:88,goal:450,raised:76,emoji:"🐕",img:"photos/pet23.jpg"},
+{name:"Teh Tarik",type:2,age:20,gender:2,health:1,vacc:3,dew:2,ster:2,photos:1,qty:1,descWords:11,fee:0,shelter:"FurryFriends JB",wait:134,goal:420,raised:64,emoji:"🐈",img:"photos/pet18.jpg"},
+{name:"Biscuit",type:1,age:5,gender:2,health:1,vacc:1,dew:1,ster:2,photos:6,qty:1,descWords:70,fee:60,shelter:"PawHope KL",wait:21,goal:320,raised:198,emoji:"🐶",img:"photos/pet11.jpg"},
+{name:"Shadow",type:2,age:36,gender:1,health:1,vacc:2,dew:3,ster:2,photos:0,qty:1,descWords:8,fee:0,shelter:"SecondChance Penang",wait:176,goal:480,raised:88,emoji:"🐈‍⬛",img:"photos/pet08.jpg"},
+{name:"Daisy",type:1,age:14,gender:2,health:2,vacc:1,dew:2,ster:1,photos:3,qty:1,descWords:45,fee:40,shelter:"MeowCare PJ",wait:73,goal:560,raised:231,emoji:"🦮",img:"photos/pet15.jpg"},
+{name:"Oyen",type:2,age:7,gender:1,health:1,vacc:2,dew:2,ster:2,photos:2,qty:1,descWords:18,fee:0,shelter:"StrayAid Ipoh",wait:64,goal:380,raised:91,emoji:"😺",img:"photos/pet14.jpg"},
+{name:"Tank",type:1,age:48,gender:1,health:2,vacc:1,dew:1,ster:1,photos:2,qty:1,descWords:35,fee:80,shelter:"FurryFriends JB",wait:193,goal:850,raised:402,emoji:"🐕",img:"photos/pet13.jpg"},
+{name:"Pearl",type:2,age:60,gender:2,health:2,vacc:1,dew:1,ster:1,photos:4,qty:1,descWords:55,fee:30,shelter:"MeowCare PJ",wait:221,goal:620,raised:287,emoji:"🐱",img:"photos/pet20.jpg"},
+{name:"Pip & siblings",type:1,age:2,gender:3,health:1,vacc:2,dew:2,ster:2,photos:7,qty:4,descWords:85,fee:100,shelter:"PawHope KL",wait:9,goal:700,raised:455,emoji:"🐩",img:"photos/pet09.jpg"},
+{name:"Nasi",type:2,age:11,gender:2,health:3,vacc:1,dew:1,ster:1,photos:3,qty:1,descWords:66,fee:0,shelter:"SecondChance Penang",wait:158,goal:1100,raised:512,emoji:"🐈",img:"photos/pet22.jpg"},
+{name:"Rex",type:1,age:24,gender:1,health:1,vacc:2,dew:2,ster:2,photos:1,qty:1,descWords:10,fee:0,shelter:"StrayAid Ipoh",wait:149,goal:520,raised:103,emoji:"🐶",img:"photos/pet17.jpg"},
+{name:"Snowball",type:2,age:4,gender:2,health:1,vacc:1,dew:1,ster:2,photos:10,qty:1,descWords:140,fee:120,shelter:"FurryFriends JB",wait:14,goal:300,raised:262,emoji:"😺",img:"photos/pet10.jpg"},
+{name:"Ginger",type:1,age:16,gender:2,health:1,vacc:3,dew:3,ster:2,photos:2,qty:1,descWords:22,fee:0,shelter:"SecondChance Penang",wait:117,goal:500,raised:129,emoji:"🦮",img:"photos/pet19.jpg"},
+{name:"Kiki",type:2,age:26,gender:2,health:1,vacc:2,dew:2,ster:2,photos:1,qty:1,descWords:13,fee:0,shelter:"PawHope KL",wait:141,goal:440,raised:71,emoji:"🐱",img:"photos/pet24.jpg"},
+{name:"Max",type:1,age:84,gender:1,health:3,vacc:1,dew:1,ster:1,photos:5,qty:1,descWords:95,fee:0,shelter:"MeowCare PJ",wait:264,goal:1300,raised:603,emoji:"🐕",img:"photos/pet21.jpg"},
+{name:"Mimi",type:2,age:6,gender:2,health:1,vacc:1,dew:2,ster:2,photos:5,qty:1,descWords:58,fee:50,shelter:"FurryFriends JB",wait:33,goal:340,raised:176,emoji:"🐈",img:"photos/pet16.jpg"}];
 PETS.forEach(p=>{p.risk=score(p).p;p.gap=p.goal-p.raised;p.matched=0});
 const rm=v=>"RM"+v.toFixed(2);
 function badge(r){return r>=.45?'<span class="badge hi">HIGH long-stay risk</span>':r>=.28?'<span class="badge md">MEDIUM risk</span>':'<span class="badge lo">LOWER risk</span>'}
 function renderPets(){document.getElementById('petGrid').innerHTML=[...PETS].sort((a,b)=>b.risk-a.risk).map(p=>`
-<div class="card"><div style="font-size:34px">${p.emoji}</div><h3>${p.name}</h3>
+<div class="card">${p.img?`<img src="${p.img}" alt="${p.name} (illustrative photo, synthetic profile)" loading="lazy" onerror="this.outerHTML='<div style=\'font-size:34px\'>${p.emoji}</div>'" style="width:100%;height:150px;object-fit:cover;border-radius:12px">`:`<div style="font-size:34px">${p.emoji}</div>`}<h3>${p.name}</h3>
 ${badge(p.risk)} <b>${(p.risk*100).toFixed(0)}%</b> <span class="small">long-stay risk · waiting ${p.wait} days · ${p.shelter}</span>
 <div class="bar" style="margin:10px 0"><i style="width:${Math.min(100,p.raised/p.goal*100)}%"></i></div>
 <span class="small">${rm(p.raised)} of ${rm(p.goal)} · gap ${rm(p.gap)}${p.matched?` · <span class="ok">+${rm(p.matched)} routed this session</span>`:''}</span></div>`).join('')}
@@ -222,9 +238,9 @@ $('pay').onclick=()=>{const{bill,don,match}=checkoutCalc();
  ledgerRows.unshift([`#${txnSeq}`,"KopiKita Café",don,match,top?`${top.p.name} (risk ${(top.p.risk*100).toFixed(0)}%, gap ${rm(top.p.gap)})`:"pool (all capped)","Held"]);
  renderLedger();
  $('allocOut').innerHTML=`<h3 style="margin-top:14px">✅ ${rm(don+match)} routed</h3>`+out.map(o=>
-  `<div class="row"><span>${o.p.emoji} ${o.p.name}</span><span class="small">risk ${(o.p.risk*100).toFixed(0)}% · gap ${rm(o.p.gap)}</span><b>${rm(o.amt)}</b></div>`).join('')
+  `<div class="row"><span>${o.p.name}</span><span class="small">risk ${(o.p.risk*100).toFixed(0)}% · gap ${rm(o.p.gap)}</span><b>${rm(o.amt)}</b></div>`).join('')
   +(left>0.01?`<p class="small">${rm(left)} stayed in pool — fairness caps reached, not forced onto one pet — it rolls to the next tranche.</p>`:'')
-  +`<p class="small">Vs equal split across all 8 pets: risk-weighting sent <b>${rm(out.filter(o=>o.p.risk>=0.4).reduce((a,o)=>a+o.amt,0))}</b> of ${rm(don+match)} to high-risk (≥40%) pets; equal split would send ${rm((don+match)*PETS.filter(p=>p.risk>=0.4).length/PETS.length)}.</p>`
+  +`<p class="small">Vs equal split across all ${PETS.length} pets: risk-weighting sent <b>${rm(out.filter(o=>o.p.risk>=0.4).reduce((a,o)=>a+o.amt,0))}</b> of ${rm(don+match)} to high-risk (≥40%) pets; equal split would send ${rm((don+match)*PETS.filter(p=>p.risk>=0.4).length/PETS.length)}.</p>`
   +`<p class="small">Receipt #${txnSeq} · state: Held → released to shelter/vet against receipt. Shopper sees this exact breakdown.</p>`;
  log(`txn #${txnSeq} settled ${rm(don)} + match ${rm(match)} → ${out.length} pets (risk-weighted, capped)`)};
 document.querySelectorAll('.atk').forEach(b=>b.onclick=()=>{const a=b.dataset.a;
